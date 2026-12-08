@@ -1,28 +1,42 @@
-# **Proyecto Catalogo** 
-Este proyecto se trata de realizar una pagina web Con el nombre catalogo donde se muestren tres productos en forma de tarjetas.
+# Proyecto Galería de Imágenes Responsiva
 
-## **descripcion de la tarjeta**
-La estructura de esta tarjeta, es la siguiente:
+Este proyecto consiste en el desarrollo de una Galería de Imágenes, diseñada para adaptarse automáticamente a distintos tamaños de pantalla.
 
-En la parte superior se encuentra el nombre del producto, utilizando un color más claro que el fondo. Debajo, se muestra la imagen del producto Más abajo, encontramos una pequeña descripción del mismo. Por último, se incluye un botón para ver más información sobre el producto,
-En cuanto a los colores, se utiliza una combinación de marrón apagado y amarillo muy claro, con una tonalidad pastel.
-
-## **Informacion Academica**
-Autor: Dismeilin Daniela De la Cruz Santana 
-
-Curso: 4 
-
-Seccion: D 
-
-Numero de lista: 4 
-
-Institucion: Instituto Politecnico Pedro Feliciano Martinez
-
-## **Capturas de pantalla**
-
-Fotos de la pagina web
-
-<img width="1366" height="594" alt="Captura de pantalla (39)" src="https://github.com/user-attachments/assets/2e22a859-25d0-4539-888f-c55575e2049d" />
+## Características principales
 
 
-<img width="1366" height="595" alt="Captura de pantalla (40)" src="https://github.com/user-attachments/assets/d408d0b4-2a6a-44ba-a43a-7b72c25fe31e" />
+* **Diseño Responsivo (Adaptable):** Uso de *Media Queries* y medidas flexibles para que la galería se visualice correctamente en cualquier dispositivo:
+  * **Computadora:** Vista completa en múltiples columnas.
+  * **Tableta:** Distribución ajustada a pantallas medianas (dos columnas).
+  * **Celular:** Vista optimizada en una sola columna para facilitar la navegación vertical.
+
+## Tecnologías utilizadas
+* HTML
+* CSS (CSS Grid, Media Queries)
+
+## Información Académica
+
+* **Autora:** Dismeilin Daniela De la Cruz Santana
+* **Curso:** 4to
+* **Sección:** D
+* **Número de lista:** 4
+* **Institución:** Instituto Politécnico Pedro Feliciano Martínez
+
+## Capturas del sitio
+
+* **modo escritorio** 
+
+![Captura modo escritorio 1](image.png)
+![Captura modo escritorio 2](image-6.png)
+
+
+* **modo Tablet** 
+
+![Captura modo Tablet 1](image-2.png)
+![Captura modo Tablet 2](image-3.png)
+
+
+* **modo Celular** 
+
+![Captura modo celular 1](image-4.png)
+![Captura modo celular 2](image-5.png)
